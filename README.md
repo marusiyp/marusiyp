@@ -5,16 +5,16 @@
 
 <p>
   <a href="https://www.linkedin.com/in/maria-pupysheva"><img src="https://img.shields.io/badge/LinkedIn-6366F1?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:marusiyp@icloud.com"><img src="https://img.shields.io/badge/Email-6366F1?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
+    <a href="mailto:marusiyp@icloud.com"><img src="https://img.shields.io/badge/Email-6366F1?style=flat-square" alt="Email"></a>
 </p>
 
 ### Training log
 
 | | |
 |:--|:--|
-| **Currently learning** | Computing & algorithms · data analysis with Python |
-| **Checkpoints** | [auto-parts-sales-database](https://github.com/marusiyp/auto-parts-sales-database) · [data-analytics-learning](https://github.com/marusiyp/data-analytics-learning) |
-| **Next epoch** | Machine learning fundamentals |
+| **Currently learning** | Data analysis with Python · Search Algorithms · ML · LLMs |
+| **Projects** | [auto-parts-sales-database](https://github.com/marusiyp/auto-parts-sales-database) · [data-analytics-learning](https://github.com/marusiyp/data-analytics-learning) |
+| **Next epoch** | Data visualisation: Power BI |
 
 ### Toolkit
 
