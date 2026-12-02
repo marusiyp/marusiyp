@@ -23,8 +23,8 @@
 ![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=flat-square&logo=numpy&logoColor=14B8A6)
 ![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=14B8A6)
 ![Jupyter](https://img.shields.io/badge/Jupyter-1E293B?style=flat-square&logo=jupyter&logoColor=14B8A6)
-![Matplotlib](https://img.shields.io/badge/Matplotlib_·_seaborn-1E293B?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-1E293B?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1E293B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTMgM3YxOGgxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTRCOEE2IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPHJlY3QgeD0iNyIgeT0iMTIiIHdpZHRoPSIzIiBoZWlnaHQ9IjYiIHJ4PSIwLjgiIGZpbGw9IiMxNEI4QTYiLz48cmVjdCB4PSIxMiIgeT0iOCIgd2lkdGg9IjMiIGhlaWdodD0iMTAiIHJ4PSIwLjgiIGZpbGw9IiMxNEI4QTYiLz48cmVjdCB4PSIxNyIgeT0iNSIgd2lkdGg9IjMiIGhlaWdodD0iMTMiIHJ4PSIwLjgiIGZpbGw9IiMxNEI4QTYiLz48L3N2Zz4%3D)
+![Excel](https://img.shields.io/badge/Excel-1E293B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iNCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE2IiByeD0iMi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNEI4QTYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0zIDkuNWgxOE0zIDE0LjVoMThNOSA0djE2TTE1IDR2MTYiIHN0cm9rZT0iIzE0QjhBNiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48L3N2Zz4%3D)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-fit-dark.svg">
